@@ -1,0 +1,138 @@
+/*
+  src/App.css
+  Styles spécifiques à l'application : thème beige / or féminin.
+  Contient :
+  - règles héritées de Create React App (logo, header)
+  - styles pour la carte produit, navbar et boutons
+*/
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom styling for the product card and greeting */
+/* Beige / gold feminine background */
+.app-bg {
+  background: linear-gradient(180deg, #fbf7f3 0%, #f6efe8 50%, #f3e9dd 100%);
+  min-height: 100vh;
+  color: #3b2f2f;
+}
+
+.product-card {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(197,158,85,0.18);
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,250,245,0.85));
+  box-shadow: 0 10px 30px rgba(88,62,28,0.08);
+}
+
+.card-top-image {
+  height: 260px;
+  object-fit: cover;
+  filter: saturate(1.03) contrast(1.02);
+}
+
+.product-name {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.product-price {
+  color: #c59d5f; /* warm gold */
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.product-description {
+  color: #5a4a43;
+  line-height: 1.5;
+}
+
+.greeting h3 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3b2f2f;
+}
+
+.greeting-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(88,62,28,0.12);
+  border: 3px solid rgba(197,158,85,0.12);
+}
+
+.product-image {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Navbar styling to match feminine gold/beige theme */
+.site-navbar {
+  background: linear-gradient(90deg, rgba(255,250,245,0.95), rgba(255,247,241,0.95));
+  border-bottom: 1px solid rgba(197,158,85,0.12);
+  box-shadow: 0 4px 18px rgba(88,62,28,0.05);
+}
+
+.site-navbar .brand {
+  color: #8b5e34;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.site-navbar .nav-link {
+  color: #5a4a43;
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.site-navbar .nav-link:hover {
+  color: #c59d5f;
+}
+
+/* Button accent override to match gold theme */
+.btn-primary {
+  background: linear-gradient(180deg, #c79f60, #b5833b);
+  border: none;
+  box-shadow: 0 6px 14px rgba(181,124,45,0.18);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background: linear-gradient(180deg, #d1aa6f, #c79f60);
+}

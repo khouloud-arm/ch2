@@ -1,0 +1,25 @@
+/*
+  src/index.css
+  Styles globaux minimaux pour le projet.
+  - Réinitialise les marges de base et définit la police du projet
+  - Définit box-sizing global pour un comportement prévisible
+*/
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  /* Font stack moderne, remplacez si vous avez une police de marque */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: #f7f9fc; /* couleur claire de fond par défaut */
+}
+
+/* box-sizing global évite les surprises lors du calcul des largeurs/paddings */
+* {
+  box-sizing: border-box;
+}
+
+/* Classe d'app utilisée dans le composant App */
+.App {
+  text-align: center;
+}
